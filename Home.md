@@ -1,3 +1,5 @@
+Day 1: 12 June 2019
+
 # **Shared Storage Marketplace:**
 
 ***
@@ -34,6 +36,7 @@ Similar to AirBNB or Getaround, we are looking for an online marketplace where p
    - Not able to contact the storage owner
    - Listed storage unit mismatches with the actual storage unit
    - Storage unit - not assigned ever after transacting the amount
+   - Storage owner not having legal documents
 
 
 
