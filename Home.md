@@ -52,6 +52,7 @@ Similar to AirBNB or Getaround, we are looking for an online marketplace where p
 * Storage owner - getting quick responses from the customer for the listed storage unit
 * Storage owner gets verified customers
 * Customers and  storage owners can provide and read reviews (Feedback)
+* Getting clear details about the storage unit
 
 
 
