@@ -8,7 +8,7 @@ Similar to AirBNB or Getaround, we are looking for an online marketplace where p
 ##  **Terminologies:-**
 
    * **_Storage owner :_** The person who owns a storage unit and wishes to list the same in our platform.
-   * **_Storage unit :_**  The space which the storage owner wishes to list. 
+   * **_Storage unit :_**  The space which the storage owner wishes to rent. 
    *  **_Customer :_**   The person who wants to book the listed storage unit.
    * **_Agent :_**        Also a customer, who bulk books and rents the same.
    * **Advertisers :** Person/organization who wishes to advertise in our platform
