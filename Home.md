@@ -41,7 +41,7 @@ Similar to AirBNB or Getaround, we are looking for an online marketplace where p
    - Storage unit - not assigned ever after transacting the amount
    - Storage owner not having legal documents
 
-## **Experience : **
+## **Experience :**
 * Customer's should be able to get the storage unit in a short period of time.
 * The Storage unit listed should meet his requirement
 * Getting storage spaces at a reasonable price
