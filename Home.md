@@ -43,9 +43,9 @@ Similar to AirBNB or Getaround, we are looking for an online marketplace where p
 
 ## **Experience :**
 * Customer's should be able to get the storage unit in a short period of time.
-* The Storage unit listed should meet his requirement
+* The Storage unit listed should meet customer's requirement
 * Getting storage spaces at a reasonable price
-* Ease of Communication with Storage and the Help and Support offered in our platform
+* Ease of Communication via the Help and Support offered in our platform
 * Safe and secure payment and confirmation for the same
 * Customer has a lot of options to choose from
 * Verified storage units are listed separately
