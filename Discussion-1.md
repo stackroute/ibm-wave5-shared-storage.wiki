@@ -19,11 +19,26 @@
 * mailId
 * UUID
 * location
+* Number of Partitions
 * partition
-      * ngdgewd
-      * wqdq
-
+   - partition number
+   - type ( refrigerated / not)
+   - status
 * totalCost
 * totalSquareFeet
+
+## user-management-service
+* name
+* mailId
+* listed Storage unit
+   - location
+   - squarefeet
+   - status
+* booked storage unit
+   - location
+   - name
+   - square feet
+   - mailId / UUID ?
+
 
 
