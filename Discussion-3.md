@@ -1,4 +1,4 @@
-# Warehouse-Service(use Mongo-db)
+# Warehouse-Service(uses Mongo-db)
   fields it contain as follows:
    * Image
    * Maild-Id(of owner)
