@@ -1,4 +1,4 @@
-# User-Service
+# User-Service(Uses Mysql)
    
    ##  Fields it contains
 ###          Name
@@ -6,6 +6,9 @@
 ###          Email-Id
 ###          Password
 ###          Aadhar number
+
+
+***
 
 * ## Controller(Mysql)
 * ## /get,/post,/delete
