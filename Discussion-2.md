@@ -1,0 +1,10 @@
+# Booking-Service(i.e User's-History uses Mysql & KAFKA(i.e producer))
+   Fields it contain are as follows:
+   * UUID
+   * Mail-Id(of User)
+   * Mail-Id(of storage-owner)
+   * Location
+   * Area
+   * Partition-Number
+   * Start-Date
+   * End-Date 
