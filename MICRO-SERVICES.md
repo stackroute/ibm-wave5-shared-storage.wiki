@@ -1,4 +1,4 @@
-# **MICRO SERVICES**
+
 
 ## User-Service(Uses Mysql)
    
@@ -9,15 +9,9 @@
 * Password
 * Aadhar number
 
-
-
-* ## Controller(Mysql)
-* ## /get,/post,/delete
-* ## JWT
-
-
-
-
+* Controller(Mysql)
+* /get,/post,/delete
+* JWT
 
 
 ## Booking-Service(uses Mysql & KAFKA (i.e producer))
