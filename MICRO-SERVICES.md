@@ -1,6 +1,6 @@
 
 
-## User-Service(Uses Mysql)
+## User-Service(Uses Mysql) + JWT
    
    ###  Fields it contains
 * Name
@@ -9,9 +9,7 @@
 * Password
 * Aadhar number
 
-* Controller(Mysql)
-* /get,/post,/delete
-* JWT
+
 
 
 ## Booking-Service(uses Mysql & KAFKA (i.e producer))
