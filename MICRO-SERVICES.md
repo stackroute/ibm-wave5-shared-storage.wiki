@@ -70,5 +70,40 @@
     location: "area",
     address: "exact address",
     occupied_partitions: ""
+    total_capacity:""
    }
+```
+
+
+## Listed Storage Unit (Owner)
+ ```
+{
+   
+    emailId: "",
+    listed storage unit: [
+        {   name: "",
+            uuid: "",
+            location: "",
+            occupied_partition: "",
+            total_partition: "",
+
+   } ]
+```
+
+
+
+## Booked Storage Unit (Client)
+ ```
+{
+   
+    emailId: "",
+    booked storage unit: [
+        {   name: "",
+            uuid: "",
+            location: "",
+            sqft: "",
+            start_date: "",
+            end_date: ""
+
+   } ]
 ```
