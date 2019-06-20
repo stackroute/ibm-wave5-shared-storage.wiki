@@ -24,13 +24,15 @@
    * End-Date 
 
 
-## User_Management Service(Using mongo)
+## User-profile Service(Using mongo)
 ### Mail-id(using this we can fetch information)
 #### Listed Storage Units
   1. Location
-  2. sq.ft
-  3. status
-  4. UUID
+  2. name
+  4. Occupied partitions
+  5. total partitions
+6. UUID
+
 
 #### Booked Storage Units
    1. UUId
@@ -42,24 +44,30 @@
 
 
 ## Warehouse-Service(uses Mongo-DB)
-  fields it contain as follows:
-   * Image
-   * Maild-Id(of owner)
-   * UUID(warehouse)
-   * Location
-   * Number of partitions
-
-   Individual-Partition:
-
-   * Number(1 to n)
-   * Refrigerator / not
-   * Status
-   * Size
-   * Cost
-   * Tenant-Information
-      * Name
-      * Mail-Id
-      * Mobile
-      * Start-Date
-      * End-Date
-    
+ 
+       ```{
+    name: "",
+    image_url: ",
+    emailId_owner: "",
+    uuid: "",
+    time_stamp: "",
+    no_of_partitions: "",
+    partitions: [
+        {
+            uuid: "",
+            type: "",
+            size: "",
+            cost: "",
+            tenant_info: {
+                name: "",
+                email_id: "",
+                mobile_no: "",
+                start_date: "",
+                end_date: ""
+            }
+        }
+    ],
+    location: "area",
+    address: "exact address",
+    occupied_partitions: ""
+}```
