@@ -44,7 +44,7 @@
 
 
 ## Warehouse-Service(uses Mongo-DB)
-   {
+ ```{
     name: "",
     image_url: ",
     emailId_owner: "",
@@ -70,3 +70,5 @@
     address: "exact address",
     occupied_partitions: ""
    }
+
+```djasjdlakjds```
