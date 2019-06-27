@@ -56,10 +56,10 @@
    address: {
    	
    	    street:,
-         plotnumber: ,
-        city:,
-        state: ,
-         pincode:
+            plotnumber: ,
+            city:,
+            state: ,
+            pincode:
    	},
      "partitions":[
        {
