@@ -1,7 +1,7 @@
 # KAFKA 
 * user-service
 * warehouse-service
-* user-management-service
+* user-profile-service
 
 
 ## user-service
@@ -17,7 +17,7 @@
 ## warehouse-service
 
 * mailId
-* UUID
+* ID
 * location
 * Number of Partitions
 * partition
@@ -27,7 +27,7 @@
 * totalCost
 * totalSquareFeet
 
-## user-management-service
+## user-profile-service
 * name
 * mailId
 * listed Storage unit
