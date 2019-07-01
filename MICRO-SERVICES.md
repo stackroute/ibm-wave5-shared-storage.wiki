@@ -11,7 +11,7 @@
 
 
 
-## Booking-Service(uses Mysql & KAFKA (i.e producer))
+## Booking-Service(uses Mongo & KAFKA )
    ### Fields it contain  are as follows:
    * UUID
    * Mail-Id(of User)
