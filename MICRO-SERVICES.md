@@ -13,14 +13,15 @@
 
 ## Booking-Service(uses Mysql & KAFKA (i.e producer))
    ### Fields it contain  are as follows:
-   * ID
+   * UUID
    * Mail-Id(of User)
    * Mail-Id(of storage-owner)
-   * Location
-   * Area
-   * Partition-Number
-   * Start-Date
-   * End-Date 
+   * Partition-Id
+   * Start-Month
+   * End-Date Month
+   * Mobile(user)
+   * User(name)
+
 
 
 ## User-profile Service(Using mongo)
