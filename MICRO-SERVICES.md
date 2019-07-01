@@ -13,7 +13,7 @@
 
 ## Booking-Service(uses Mongo & KAFKA )
    ### Fields it contain  are as follows:
-   * UUID
+   * Warehouse-ID
    * Mail-Id(of User)
    * Mail-Id(of storage-owner)
    * Partition-Id
